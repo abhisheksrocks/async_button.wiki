@@ -1,4 +1,4 @@
-<img src='https://github.com/abhisheksrocks/async_button/blob/main/doc/gif/login_sample.gif?raw=true' width=100%>
+<img src='https://github.com/abhisheksrocks/async_button/blob/main/doc/gif/example_login_btn.gif?raw=true' width=100%>
 
 In the above example:
 
